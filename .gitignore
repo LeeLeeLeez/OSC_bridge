@@ -1,0 +1,22 @@
+# Local captures and browser tests
+/snapshots/
+/preview.png
+/viewer-preview.png
+*.zip
+
+# Python, local notes and credentials
+__pycache__/
+*.py[cod]
+.venv/
+.codex-handoffs/
+.env
+.gh_token
+*.log
+*.bak*
+
+# Local publishing tools
+/gh_upload.py
+/upload_gui.py
+/test_gh_upload.py
+/启动上传GitHub.cmd
+/上传说明.md
